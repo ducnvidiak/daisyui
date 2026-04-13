@@ -1,0 +1,4 @@
+phân vùng lớp tương đương và giá trị biên
+Equivalence Partitioning (EP)
+
+Boundary value analysis (BVA)
